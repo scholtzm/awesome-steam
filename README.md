@@ -195,6 +195,7 @@ The purpose of this document is to provide a quick overview over existing packag
 - [SteamDesktopAuthenticator](https://github.com/Jessecar96/SteamDesktopAuthenticator) - Desktop implementation of Steam's mobile authenticator app.
 - [protonenv](https://github.com/rizkiarm/protonenv) - Simple Proton version and prefix management.
 - [steam-desktop-authenticator-multiplatform](https://github.com/tre3p/steam-desktop-authenticator-multiplatform) - Steam desktop authenticator.
+- [Manalens Steam tools](https://manalens.dev/tools) - Free browser tools for Steam developers, such as a UTM link builder, App ID finder, capsule sizes and preview, and sales and revenue estimators.
 
 ### Discussion Boards
 
