@@ -88,6 +88,7 @@ The purpose of this document is to provide a quick overview over existing packag
 - [steamrep](https://github.com/scholtzm/node-steamrep) - Check user's SteamRep reputation.
 - [reptf](https://github.com/scholtzm/node-reptf) - Check user's rep.tf reputation.
 - [steamapis](https://github.com/itsjfx/node-steamapis) - Module to use the API of [steamapis.com](https://steamapis.com).
+- [@cs2sh/client](https://github.com/open-mesa/cs2sh-sdks/tree/main/typescript) - TypeScript client for [cs2.sh](https://cs2.sh/) with Steam orderbooks and sale history for Counter-Strike 2 items.
 
 ### C&#35;
 
